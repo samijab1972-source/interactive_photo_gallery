@@ -1,0 +1,75 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Photo Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Interactive Photo Gallery</h1>
+        <p>Explore beautiful landscapes using your mouse or keyboard.</p>
+    </header>
+
+    <main>
+
+        <div id="image" role="status" aria-live="polite">
+            Hover over or focus on an image below to display it here.
+        </div>
+
+        <h2>Photo Collection</h2>
+
+        <div class="gallery">
+
+            <figure>
+                <img src="image1.jpg"
+                     alt="Snowy mountains unde…
+[10:32 PM, 06/12/2026] Bety: function upDate(previewPic) {
+
+    console.log("upDate function triggered");
+
+    let imageDiv = document.getElementById("image");
+
+    imageDiv.style.backgroundImage =
+        "url('" + previewPic.src + "')";
+
+    imageDiv.textContent = previewPic.alt;
+}
+
+
+function undo() {
+
+    console.log("undo function triggered");
+
+    let imageDiv = document.getElementById("image");
+
+    imageDiv.style.backgroundImage = "url('')";
+
+    imageDiv.textContent =
+        "Hover over or focus on an image below to display it here.";
+}
+
+
+function addTabFocus() {
+
+    console.log("Page loaded - adding tabindex");
+
+    let images = document.querySelectorAll(".gallery img");
+
+    for (let i = 0; i < images.length; i++) {
+
+        images[i].setAttribute("tabindex", "0");
+
+    }
+
+}
+
+
+window.addEventListener("load", addTabFocus);
