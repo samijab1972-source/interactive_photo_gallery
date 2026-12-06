@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -30,46 +30,65 @@
 
             <figure>
                 <img src="image1.jpg"
-                     alt="Snowy mountains unde…
-[10:32 PM, 06/12/2026] Bety: function upDate(previewPic) {
+                     alt="Snowy mountains under a beautiful blue sky"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
 
-    console.log("upDate function triggered");
+            <figure>
+                <img src="image2.jpg"
+                     alt="Beautiful tropical beach with clear blue water"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
 
-    let imageDiv = document.getElementById("image");
+            <figure>
+                <img src="image3.jpg"
+                     alt="Green forest surrounded by tall trees"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
 
-    imageDiv.style.backgroundImage =
-        "url('" + previewPic.src + "')";
+            <figure>
+                <img src="image4.webp"
+                     alt="Golden sand dunes in a large desert"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
 
-    imageDiv.textContent = previewPic.alt;
-}
+            <figure>
+                <img src="image5.jpg"
+                     alt="Peaceful lake surrounded by green mountains"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
 
+            <figure>
+                <img src="image6.jpg"
+                     alt="Beautiful waterfall flowing over rocky cliffs"
+                     onmouseover="upDate(this)"
+                     onmouseleave="undo()"
+                     onfocus="upDate(this)"
+                     onblur="undo()">
+            </figure>
 
-function undo() {
+        </div>
 
-    console.log("undo function triggered");
+    </main>
 
-    let imageDiv = document.getElementById("image");
+    <footer>
+        <p>Interactive Photo Gallery - Final Project</p>
+    </footer>
 
-    imageDiv.style.backgroundImage = "url('')";
-
-    imageDiv.textContent =
-        "Hover over or focus on an image below to display it here.";
-}
-
-
-function addTabFocus() {
-
-    console.log("Page loaded - adding tabindex");
-
-    let images = document.querySelectorAll(".gallery img");
-
-    for (let i = 0; i < images.length; i++) {
-
-        images[i].setAttribute("tabindex", "0");
-
-    }
-
-}
-
-
-window.addEventListener("load", addTabFocus);
+</body>
+</html>
